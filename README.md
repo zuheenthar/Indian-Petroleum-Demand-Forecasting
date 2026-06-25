@@ -23,4 +23,4 @@ This project forecasts Indian petroleum demand using Facebook Prophet, Python, a
 The Prophet forecasting model successfully predicted future petroleum demand trends and provided useful business insights through interactive Power BI dashboards.
 
 ## Author
-Zuheenthar S.
+Zuheenthar S.I
